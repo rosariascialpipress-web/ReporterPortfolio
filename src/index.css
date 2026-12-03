@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --coral: #D84B39;
+    --buttercup: #FBEE78;
+    --ink: #141414;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  .font-editorial {
+    font-family: 'Lora', Georgia, serif;
+  }
+}
+
+.about-gradient-bg {
+  background: linear-gradient(
+    180deg,
+    #D84B39 0%,
+    #D84B39 28%,
+    #E17843 58%,
+    #EEB358 82%,
+    #F5E26E 100%
+  );
+}
+
+.contact-mesh-bg {
+  background-color: #F6E270;
+  background-image:
+    radial-gradient(ellipse 48% 72% at 50% 42%, #D84B39 0%, #DB553D 38%, rgba(216, 75, 57, 0) 76%),
+    radial-gradient(ellipse 38% 58% at 62% 35%, #F6E270 0%, rgba(246, 226, 112, 0.85) 38%, rgba(246, 226, 112, 0) 75%),
+    radial-gradient(ellipse 46% 68% at 88% 55%, #D84B39 0%, #DF6442 42%, rgba(216, 75, 57, 0) 78%),
+    radial-gradient(ellipse 45% 65% at 14% 72%, #F8E87E 0%, rgba(248, 232, 126, 0) 72%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-wave {
+    animation: none !important;
+  }
+}
